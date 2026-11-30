@@ -25,8 +25,16 @@ Sophie autorise (17/11) à trouver aussi des sujets soi-même, reliés de près 
   8. Fond en mouvement possible : vidéo vrai_pieds_sable_vague
 - lun 21/12 : Les Saisons de la Vie
 - mer 23/12 : La Gratitude
-- lun 28/12 : Le Corps comme Maison
-- mer 30/12 : Créer sa Vie
+- (30/11) Sujets de sa retraite en Espagne, validés par Sophie comme PROCHAINES canalisations (sans substances, sans Leslie, sans famille/inceste ; dire « ma retraite », jamais le mot ayahuasca ; matière dans l'épilogue du livre) :
+- lun 28/12 : J'ai lutté comme si l'Amour devait se mériter (il suffisait de le recevoir)
+- mer 30/12 : Recevoir les yeux fermés (« et Toi, tu sais recevoir ? »)
+- lun 04/01 : Sois douce avec Toi (embrasser ses larmes) — période de vigilance du guide, contenu doux, rien à vendre
+- mer 06/01 : Regarder ses parents dans les yeux (redonner sa place à chacun)
+- lun 11/01 : La constellation familiale expliquée simplement (après sa formation des 19-20/12)
+- mer 13/01 : J'ai compris l'Unité en dansant (la légèreté après la bataille)
+- lun 18/01 : L'intégration, l'étape qu'on oublie (laisser se poser avant de décider)
+- mer 20/01 : Le Corps comme Maison (décalé)
+- lun 25/01 : Créer sa Vie (décalé)
 
 ## Thèmes
 1. Le Pardon
