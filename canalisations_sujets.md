@@ -26,7 +26,7 @@ Sophie autorise (17/11) à trouver aussi des sujets soi-même, reliés de près 
 - lun 21/12 : Les Saisons de la Vie
 - mer 23/12 : La Gratitude
 - (30/11) Sujets de sa retraite en Espagne, validés par Sophie comme PROCHAINES canalisations (sans substances, sans Leslie, sans famille/inceste ; dire « ma retraite », jamais le mot ayahuasca ; matière dans l'épilogue du livre) :
-- lun 28/12 : J'ai lutté comme si l'Amour devait se mériter (il suffisait de le recevoir)
+- [x] lun 28/12 : J'ai lutté comme si l'Amour devait se mériter — reçue et montée le 01/12 (139 s, passage incompris coupé à 1 min 16, 4 images de Sophie + banque)
 - mer 30/12 : Recevoir les yeux fermés (« et Toi, tu sais recevoir ? »)
 - lun 04/01 : Sois douce avec Toi (embrasser ses larmes) — période de vigilance du guide, contenu doux, rien à vendre
 - mer 06/01 : Regarder ses parents dans les yeux (redonner sa place à chacun)
