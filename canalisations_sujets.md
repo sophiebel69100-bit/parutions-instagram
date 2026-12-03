@@ -36,7 +36,7 @@ Sophie autorise (17/11) à trouver aussi des sujets soi-même, reliés de près 
 - mer 20/01 : Le Corps comme Maison (décalé)
 - lun 25/01 : Créer sa Vie (décalé)
 - mer 27/01 : La colère qui protégeait la honte — matière (03/12, ses mots) : compris APRÈS la retraite, à la maison ; pendant la première cérémonie elle a senti partir la honte ; ensuite elle a réalisé que la colère était partie avec elle, que tout l'agaçait avant parce qu'elle portait ce poids ; dans le corps : légèreté et paix
-- lun 01/02 : La paix quand on arrête de rejeter la faute sur les autres — matière (03/12) : un appel récent où il n'y avait plus aucune colère ni animosité, elle a pris des nouvelles de tout le monde, on l'a remerciée, elle a pleuré de soulagement (sa règle : rien sur sa famille → ne pas dire « mon papa » sans son accord)
+- lun 01/02 : La paix quand on arrête de rejeter la faute sur les autres — matière (03/12) : un appel récent où il n'y avait plus aucune colère ni animosité, elle a pris des nouvelles de tout le monde, on l'a remerciée, elle a pleuré de soulagement (dire « un proche », jamais « mon papa » — décision du 03/12)
 
 ## Thèmes
 1. Le Pardon
@@ -146,3 +146,4 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 ## Appel à l'action (décision du 03/12)
 - UN SEUL appel par parution : le bloc « 🎁 Je t'offre mon livre / L'abondance, du chaos au secret révélé / Demande ton exemplaire, lien en bio » UNIQUEMENT sur les extraits du livre ; partout ailleurs « Je commence par un échange · 15 min offertes en visio · lien en bio » (plus de « Abonne-toi » ni « Suis-moi » dans les légendes) ; plus de story livre quotidienne à 16h
 - Bloc de légende : « Le Bonheur t'attend au bout du Chemin » (au lieu de « Vibre »)
+- (03/12) Dans les VIDÉOS (canalisations et pubs), on GARDE le bouton doré « Abonne-toi » qui clignote, comme avant ; la règle d'un seul appel vaut pour les légendes
