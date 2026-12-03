@@ -130,3 +130,13 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - Série livre : bouton doré remplacé par « 🎁 Je t'offre mon livre · Demande ton exemplaire · lien en bio » (clignote dès 4,2 s)
 - Story livre offert chaque jour à 16h (alternance des 2 visuels) : programmée jusqu'au 04/12 → à prolonger à chaque nouvelle préparation
 - Toute nouvelle parution préparée doit intégrer ce bloc
+
+## NOUVELLE DIRECTION (03/12, demandée par Sophie, à appliquer à TOUTE parution préparée à partir de maintenant)
+- Contexte : elle revient de sa retraite transformée ; a lâché colère et honte portées depuis l'enfance ; vraie paix ; plus d'ego spirituel, plus besoin de paraître celle qui sait ; les parutions doivent lui ressembler exactement
+- Voulu : simple, vrai, humain, comme à une amie ; partir de ce qu'elle vit, ressent, comprend, avec SES mots, jamais de phrases toutes faites ; ton doux, calme, apaisé, parfois léger et drôle ; humilité (elle partage un chemin, ne donne pas de leçons) ; mots concrets du corps et du quotidien (respirer, recevoir, se reposer, pleurer, danser) plutôt que concepts
+- Interdit : vocabulaire perché / marketing spirituel (vibrations, fréquences, matrice, manifestation, quantique, éveil, mission d'âme, élue, lignée sacrée) ; promesses (« attire l'abondance », « change ta vie en 7 jours ») ; ton de coach qui sait mieux ; phrases grandiloquentes ou trop poétiques qui sonnent creux ; éviter aussi les injonctions type « Répète : … », « Il sait », « Ton Cœur sait »
+- Remplace l'ancienne « direction hyper positive » du 11/11 et la promo Résonance avec l'accroche « Le pouvoir de la Manifestation » (ne plus l'utiliser)
+- Thèmes du moment : l'amour ne se mérite pas, il se reçoit ; recevoir les yeux fermés ; constellation familiale expliquée simplement ; regarder ses parents dans les yeux ; « sois douce avec toi » ; comprendre l'unité en dansant ; l'intégration, laisser se poser ; la colère qui protégeait la honte ; la paix quand on arrête de rejeter la faute sur les autres
+- Règles gardées : jamais de substance nommée (ni ayahuasca, ni champignons, ni Bufo) → « retraite » ou « cérémonie » ; rien sur sa vie de couple, sa séparation, sa famille, l'inceste ; charte inchangée (Ubuntu, photos lumineuses dorées, CTA DORÉS, inclusif avec parenthèses, une idée par ligne, pas de point final, UN SEUL appel à l'action par parution)
+- Canalisations : sujets tirés de ce qu'elle a réellement vécu ; avant chaque nouvelle série, lui poser 2 ou 3 questions pour que les idées viennent d'elle
+- TEST avant chaque parution : Sophie pourrait-elle dire ça à voix haute à une amie sans se sentir perchée ? Sinon, réécrire
