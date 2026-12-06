@@ -173,3 +173,4 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - (06/12) Idée de Sophie : chaque facetime inclura la LECTURE d’un extrait du chapitre (~30 s) ; format (lecture face caméra ou voix sur images) à confirmer par elle
 - (06/12) Série « Extraits de mon livre » MISE EN PAUSE (Sophie : « l’extrait audio ne donne pas envie de lire le livre ») ; entrées déplacées dans livre_en_pause.json ; à repenser avec elle
 - (06/12) Remplace la série audio : 2 publications livre « du chaos au secret » (sam 12/12 11h et sam 02/01 11h, CTA livre offert) qui lancent les facetimes du 04/01 ; chaque facetime finira sur la suite (« Comment j’en suis sortie ? C’est dans le chapitre suivant… et dans mon livre »)
+- (06/12) Bloc « Une Respiration pour Revenir à TOI / … / Pour Rayonner Dans TA VIE » SUPPRIMÉ de toutes les légendes : ne plus jamais le mettre
