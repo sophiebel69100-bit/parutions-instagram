@@ -161,3 +161,5 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - Donc : famille, couple, séparation, son histoire de violences, son rapport au corps… tout ce qui est ÉCRIT dans le livre peut être repris, avec ses mots à elle (les règles « rien sur la famille / le couple / la séparation » des 13/11, 30/11 et 03/12 ne s'appliquent plus à ce qui figure dans le livre)
 - Ce qui n'est PAS dans le livre reste soumis aux anciennes règles (ne rien révéler de plus que le livre)
 - Toujours : jamais de substance nommée (le livre n'en nomme aucune) ; pas de prénoms (le livre désigne les gens par leur rôle) ; un seul appel à l'action ; les passages sur les violences : avec sobriété, ses mots exacts, et la mention des ressources d'écoute en fin de légende
+
+- (06/12) À PARTIR DE JANVIER 2027, les canalisations enregistrées (audio sur images) sont REMPLACÉES par des vidéos face caméra de Sophie ; les 28/12 et 30/12 restent des canalisations audio. Modalités (sujets, jours, durée) : à fixer avec elle
