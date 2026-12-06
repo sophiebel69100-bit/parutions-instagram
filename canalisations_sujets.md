@@ -147,3 +147,9 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - UN SEUL appel par parution : le bloc « 🎁 Je t'offre mon livre / L'abondance, du chaos au secret révélé / Demande ton exemplaire, lien en bio » UNIQUEMENT sur les extraits du livre ; partout ailleurs « Je commence par un échange · 15 min offertes en visio · lien en bio » (plus de « Abonne-toi » ni « Suis-moi » dans les légendes) ; plus de story livre quotidienne à 16h
 - Bloc de légende : « Le Bonheur t'attend au bout du Chemin » (au lieu de « Vibre »)
 - (03/12) Dans les VIDÉOS (canalisations et pubs), on GARDE le bouton doré « Abonne-toi » qui clignote, comme avant ; la règle d'un seul appel vaut pour les légendes
+
+## Profondeur et livre (06/12, demandé par Sophie)
+- Publications plus PROFONDES, reliées à son livre (inspiration : les « Message du jour » d'Élisa Benslimane) ; les mots plus spirituels (conscience, alchimie intérieure…) sont de nouveau acceptés, mais toujours sans promesse ni ton de coach
+- Source principale : son livre numérique, qu'elle enrichit au fil de sa vie → https://claude.ai/artifact/73qQCQdr3eU2p7EWuQ8NKW (Artifact read) ; le relire à CHAQUE préparation pour repérer les nouveaux passages ; citer ses phrases (« Dans mon livre, j'ai écrit : … ») 
+- Ne JAMAIS reprendre les passages sur les violences subies, la famille (parents, sœur, frères, grand-mère), le couple ou ses ex : seulement son chemin intérieur (la Clé, revenir à soi, se choisir, le Silence qui repose, la petite fille, aimer sans porter, recevoir, créer, le souffle de Bali, les mantras des encarts « Je te confie mon secret »)
+- L'appel à l'action reste « Je commence par un échange » (le livre seulement sur les extraits du livre)
