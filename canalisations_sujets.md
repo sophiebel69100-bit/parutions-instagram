@@ -36,7 +36,7 @@ Sophie autorise (17/11) à trouver aussi des sujets soi-même, reliés de près 
 - mer 20/01 : Le Corps comme Maison (décalé)
 - lun 25/01 : Créer sa Vie (décalé)
 - mer 27/01 : La colère qui protégeait la honte — matière (03/12, ses mots) : compris APRÈS la retraite, à la maison ; pendant la première cérémonie elle a senti partir la honte ; ensuite elle a réalisé que la colère était partie avec elle, que tout l'agaçait avant parce qu'elle portait ce poids ; dans le corps : légèreté et paix
-- lun 01/02 : La paix quand on arrête de rejeter la faute sur les autres — matière (03/12) : un appel récent où il n'y avait plus aucune colère ni animosité, elle a pris des nouvelles de tout le monde, on l'a remerciée, elle a pleuré de soulagement (dire « un proche », jamais « mon papa » — décision du 03/12)
+- lun 01/02 : La paix quand on arrête de rejeter la faute sur les autres — matière (03/12) : un appel récent où il n'y avait plus aucune colère ni animosité, elle a pris des nouvelles de tout le monde, on l'a remerciée, elle a pleuré de soulagement (06/12 : le passage est dans le livre, donc « mon papa » est possible)
 
 ## Thèmes
 1. Le Pardon
