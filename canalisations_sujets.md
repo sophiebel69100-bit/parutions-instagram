@@ -155,3 +155,9 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - L'appel à l'action reste « Je commence par un échange » (le livre seulement sur les extraits du livre)
 
 - (06/12) Face caméra : Sophie apparaîtra avec son visage dans ses reels À PARTIR DE JANVIER 2027 (rêve de l’ambassadrice : « le moment était venu de me montrer, avec ma voix, avec mon visage, sans filtre ») ; à la préparation de début janvier, lui proposer une liste de tournage simple à partir de son livre
+
+## TOUT LE LIVRE EST UTILISABLE (06/12, décision de Sophie — REMPLACE les exclusions précédentes)
+- « Tout ce qui est accessible dans mon livre est accessible pour Instagram et doit me ressembler le plus possible. Je dévoile tout dans mon livre, donc pas d'intérêt de le cacher dans mes parutions »
+- Donc : famille, couple, séparation, son histoire de violences, son rapport au corps… tout ce qui est ÉCRIT dans le livre peut être repris, avec ses mots à elle (les règles « rien sur la famille / le couple / la séparation » des 13/11, 30/11 et 03/12 ne s'appliquent plus à ce qui figure dans le livre)
+- Ce qui n'est PAS dans le livre reste soumis aux anciennes règles (ne rien révéler de plus que le livre)
+- Toujours : jamais de substance nommée (le livre n'en nomme aucune) ; pas de prénoms (le livre désigne les gens par leur rôle) ; un seul appel à l'action ; les passages sur les violences : avec sobriété, ses mots exacts, et la mention des ressources d'écoute en fin de légende
