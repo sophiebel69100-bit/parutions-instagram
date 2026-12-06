@@ -171,3 +171,4 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - (06/12) AVANT LE 04/01 : faire un point avec Sophie sur le livre (relire la dernière version, comparer, mettre à jour le doc des facetimes)
 - Quand Sophie demande « le thème de ma vidéo » : relire le livre numérique À CE MOMENT-LÀ, prendre le chapitre suivant dans l’ordre de la série, et lui donner le fil (accroche, vécu, compris, secret, question) à jour des derniers ajouts ; mettre le doc à jour en même temps
 - (06/12) Idée de Sophie : chaque facetime inclura la LECTURE d’un extrait du chapitre (~30 s) ; format (lecture face caméra ou voix sur images) à confirmer par elle
+- (06/12) Série « Extraits de mon livre » MISE EN PAUSE (Sophie : « l’extrait audio ne donne pas envie de lire le livre ») ; entrées déplacées dans livre_en_pause.json ; à repenser avec elle
