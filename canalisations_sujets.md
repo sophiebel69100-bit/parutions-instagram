@@ -163,3 +163,8 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - Toujours : jamais de substance nommée (le livre n'en nomme aucune) ; pas de prénoms (le livre désigne les gens par leur rôle) ; un seul appel à l'action ; les passages sur les violences : avec sobriété, ses mots exacts, et la mention des ressources d'écoute en fin de légende
 
 - (06/12) À PARTIR DE JANVIER 2027, les canalisations enregistrées (audio sur images) sont REMPLACÉES par des vidéos face caméra de Sophie ; les 28/12 et 30/12 restent des canalisations audio. Modalités (sujets, jours, durée) : à fixer avec elle
+
+## Série facetimes « Mon livre chapitre par chapitre » (06/12)
+- À partir du lun 04/01, chaque lundi et mercredi 18h30 : une vidéo face caméra par chapitre, dans l’ordre (04/01 Prologue … 10/02 ch.11, 15/02 Secret révélé) ; remplace le planning des sujets de retraite et des canalisations à partir du 04/01
+- Fil conducteur de chaque vidéo (accroche, vécu, compris, secret, question) dans son doc : https://claude.ai/artifact/HrRh4xbiY3t79YWSCkaToX — à mettre à jour avant chaque tournage si le chapitre a changé dans le livre
+- Elle filme et m’envoie la vidéo ; je fais le montage (sous-titres, habillage doré, bouton Abonne-toi) ; légende avec appel « Je commence par un échange »
