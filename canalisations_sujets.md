@@ -153,3 +153,5 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - Source principale : son livre numérique, qu'elle enrichit au fil de sa vie → https://claude.ai/artifact/73qQCQdr3eU2p7EWuQ8NKW (Artifact read) ; le relire à CHAQUE préparation pour repérer les nouveaux passages ; citer ses phrases (« Dans mon livre, j'ai écrit : … ») 
 - Ne JAMAIS reprendre les passages sur les violences subies, la famille (parents, sœur, frères, grand-mère), le couple ou ses ex : seulement son chemin intérieur (la Clé, revenir à soi, se choisir, le Silence qui repose, la petite fille, aimer sans porter, recevoir, créer, le souffle de Bali, les mantras des encarts « Je te confie mon secret »)
 - L'appel à l'action reste « Je commence par un échange » (le livre seulement sur les extraits du livre)
+
+- (06/12) Face caméra : Sophie apparaîtra avec son visage dans ses reels À PARTIR DE JANVIER 2027 (rêve de l’ambassadrice : « le moment était venu de me montrer, avec ma voix, avec mon visage, sans filtre ») ; à la préparation de début janvier, lui proposer une liste de tournage simple à partir de son livre
