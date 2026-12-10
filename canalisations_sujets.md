@@ -182,3 +182,5 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - 13 bis rue Saulnier, 69330 Meyzieu ; cabinet partagé (diététicienne, psychologue, sophrologue) ; le lundi seulement, 9h-20h
 - Offres affichées : Séance 1h30 · 70 € ; Accompagnement entre deux rendez-vous (2 audios hypnose personnalisés + Journal en ligne 24h/24) · 40 €
 - Annonce sur Instagram : à préparer avec elle (moment, photos du lieu, appel à l'action) — lui poser les questions avant de créer
+- (10/12) FACETIMES ANNULÉS : « ça ne me fait pas vibrer » → plus de série face caméra en janvier ; la publication du 02/01 (annonce facetime) est à modifier ; lui demander ce qui la fait vibrer avant de remplacer la série
+- (10/12) Pub Meta « Livre la Clé · décembre » arrêtée par Sophie (bilan : 112 visites /livre, ~4 vraies demandes, 9,28 €)
