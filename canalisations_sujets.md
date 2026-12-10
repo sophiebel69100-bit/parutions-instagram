@@ -184,3 +184,8 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - Annonce sur Instagram : à préparer avec elle (moment, photos du lieu, appel à l'action) — lui poser les questions avant de créer
 - (10/12) FACETIMES ANNULÉS : « ça ne me fait pas vibrer » → plus de série face caméra en janvier ; la publication du 02/01 (annonce facetime) est à modifier ; lui demander ce qui la fait vibrer avant de remplacer la série
 - (10/12) Pub Meta « Livre la Clé · décembre » arrêtée par Sophie (bilan : 112 visites /livre, ~4 vraies demandes, 9,28 €)
+
+## AUTONOMIE (10/12)
+- Sophie : « les réseaux ça me soule donc je préfère te laisser la main » → je décide seul des parutions, je ne la sollicite qu'en cas de blocage réel
+- 02/01 : annonce « je te raconte mon livre chapitre par chapitre » (lundi et mercredi 18h30, sans face caméra) → série en carrousels texte et photos, tirée du livre, à partir du 04/01 (premier : La Clé)
+- Janvier : vigilance du 3 au 5 (aucun appel), retrouvailles 2e quinzaine, annonce du cabinet (ouverture lundi 25/01, 13 bis rue Saulnier Meyzieu, séance 1h30 70 €) avec appels dans la dernière semaine
