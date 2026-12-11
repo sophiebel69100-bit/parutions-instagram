@@ -190,3 +190,4 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - 02/01 : annonce « je te raconte mon livre chapitre par chapitre » (lundi et mercredi 18h30, sans face caméra) → série en carrousels texte et photos, tirée du livre, à partir du 04/01 (premier : La Clé)
 - Janvier : vigilance du 3 au 5 (aucun appel), retrouvailles 2e quinzaine, annonce du cabinet (ouverture lundi 25/01, 13 bis rue Saulnier Meyzieu, séance 1h30 70 €) avec appels dans la dernière semaine
 - (10/12) Sophie : continuer à promouvoir le livre avec des EXTRAITS du livre, et garder tout le reste comme avant : jeux, méthodes, joie, messages canalisés, etc.
+- (11/12) Sophie ouvre simplement son agenda au cabinet dès le lundi 14/12 (stories sam 12 à 17h et lun 14 à 8h30, appel « 📅 Je prends rendez-vous · lien en bio ») ; la vraie annonce reste pour le 25/01
