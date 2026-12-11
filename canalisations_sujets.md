@@ -192,3 +192,4 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - (10/12) Sophie : continuer à promouvoir le livre avec des EXTRAITS du livre, et garder tout le reste comme avant : jeux, méthodes, joie, messages canalisés, etc.
 - (11/12) Sophie ouvre simplement son agenda au cabinet dès le lundi 14/12 (stories sam 12 à 17h et lun 14 à 8h30, appel « 📅 Je prends rendez-vous · lien en bio ») ; la vraie annonce reste pour le 25/01
 - (11/12) Sophie veut retrouver chaque semaine le JEU de la grille de mots (« les 3 premiers mots que tu vois », f_grille) et une MÉTHODE en grand mot typographique comme « PNL » (f_typo / f_typo2)
+- (11/12) Sophie : ARRÊTER la mer, la rivière et toujours les mêmes images → puiser dans TOUTE la banque (~150 photos et vidéos) ; au plus 1 photo d'eau (mer, rivière, plage) par semaine ; choisir d'abord les photos jamais ou rarement utilisées
