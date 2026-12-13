@@ -193,3 +193,5 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - (11/12) Sophie ouvre simplement son agenda au cabinet dès le lundi 14/12 (stories sam 12 à 17h et lun 14 à 8h30, appel « 📅 Je prends rendez-vous · lien en bio ») ; la vraie annonce reste pour le 25/01
 - (11/12) Sophie veut retrouver chaque semaine le JEU de la grille de mots (« les 3 premiers mots que tu vois », f_grille) et une MÉTHODE en grand mot typographique comme « PNL » (f_typo / f_typo2)
 - (11/12) Sophie : ARRÊTER la mer, la rivière et toujours les mêmes images → puiser dans TOUTE la banque (~150 photos et vidéos) ; au plus 1 photo d'eau (mer, rivière, plage) par semaine ; choisir d'abord les photos jamais ou rarement utilisées
+- (13/12) CABINET ANNULÉ par Sophie (« ça ne me fait pas vibrer ») : plus aucune annonce ni appel au cabinet (stories agenda des 12 et 14/12 retirées, rien en janvier). Elle garde les Séances à domicile et la Balade Méditative
+- (13/12) Token Instagram invalidé par Meta le 12/12 vers 10h (session changée) : rien publié du 12/12 11h au 13/12 ; publication livre du 12/12 déplacée au mar 15/12 11h
