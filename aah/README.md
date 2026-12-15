@@ -1,5 +1,5 @@
 # All About Her · @all.about.her.lyon
-Soirées filles et queer à Lyon créées par Sophie (20h-2h) : blind test en début de soirée, écran géant pour chanter ensemble, dancefloor by Annelo'B. Généraliste.
+Soirées filles et queer à Lyon créées par Sophie (20h-2h) : planches charcuterie fromage 20h-22h, blind test en début de soirée, écran géant pour chanter ensemble, dancefloor by Annelo'B. Généraliste.
 Caritative : 1 € par entrée reversé à La Toile (accueil de jour OUVERT à Lyon, Croix-Rousse, pour personnes trans, non-binaires et femmes en précarité, sans-abri en priorité : mise à l'abri en journée, douche PMR, kits d'hygiène, accompagnement logement/emploi/santé/droits, domiciliation, ateliers le mardi ; latoileaccueil.fr) ; don libre possible en réservant.
 Première soirée : vendredi 12 février 2027, L'Atelier, 24 av. Joannès Masset, Lyon 9. Mensuelle si la première est remplie.
 Charte : noir, or, arc-en-ciel, logo All about HER ; boutons dorés.
