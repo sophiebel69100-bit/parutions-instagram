@@ -9,3 +9,4 @@ Token : secret IG_TOKEN_2 ; le robot vérifie que le compte est bien all.about.h
 
 ## Chansons (15/12, consigne de Sophie)
 Blind test et jeux : chansons FUN des années 1980, 1990, 2000, d'artistes FEMMES adulées par la communauté queer. Pistes : Cyndi Lauper (Girls Just Want to Have Fun 1983), Madonna (Like a Prayer 1989, Vogue 1990, Hung Up 2005), Mylène Farmer (Libertine 1986, Désenchantée 1991), Cher (Believe 1998), Kylie Minogue (Can't Get You Out of My Head 2001), Britney Spears (Toxic 2004), Whitney Houston (I Wanna Dance with Somebody 1987), Céline Dion, Lady Gaga (Just Dance 2008, Poker Face 2008), Beyoncé (Single Ladies 2008), Jeanne Mas, France Gall (Ella, elle l'a 1987), Lorie, Alizée (Moi… Lolita 2000), Spice Girls (Wannabe 1996), Gloria Gaynor, Diana Ross. Jamais de paroles recopiées : titre + émojis seulement
+DJ : Annelo'B, Instagram @annelob69 (la mentionner dans les légendes où elle apparaît)
