@@ -55,6 +55,7 @@ const estVideo = f => /\.mp4$/i.test(f);
 const maintenant = Date.now();
 
 for (const p of prog.parutions || []) {
+  if (process.env.VALIDATION === '1' && p.valide !== true) continue; // en attente de validation par Sophie
   if (etat.published[p.id]) continue;
   const t = Date.parse(p.date);
   if (isNaN(t) || t < debut || t > maintenant || maintenant - t > FENETRE_HEURES * 3600e3) continue;
