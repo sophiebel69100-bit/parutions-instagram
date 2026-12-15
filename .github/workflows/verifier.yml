@@ -1,0 +1,17 @@
+name: Vérifier les comptes
+on:
+  workflow_dispatch:
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Quel compte pour chaque code ?
+        env:
+          T1: ${{ secrets.IG_TOKEN }}
+          T2: ${{ secrets.IG_TOKEN_2 }}
+        run: |
+          for v in T1 T2; do
+            t="${!v}"
+            if [ -z "$t" ]; then echo "$v : vide"; continue; fi
+            echo "$v : $(curl -s "https://graph.instagram.com/v22.0/me?fields=username,account_type&access_token=$t" | python3 -c 'import json,sys;d=json.load(sys.stdin);print(d.get("username") or d.get("error",{}).get("message"), d.get("account_type",""))')"
+          done
