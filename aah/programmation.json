@@ -1,4 +1,63 @@
 {
  "compte": "all.about.her.lyon",
- "parutions": []
+ "parutions": [
+  {
+   "id": "aah-2026-12-16-post",
+   "date": "2026-12-16T18:30:00+01:00",
+   "type": "post",
+   "medias": [
+    "aah/media/2026-12-16/16-12_concept.jpg"
+   ],
+   "legende": "Tu attendais une soirée comme ça à Lyon ?\nElle arrive 💛\n\n🎶 20h : blind test, en équipe avec tes copines\n🎤 Ensuite, les paroles sur écran géant, et tout le monde chante\n🪩 Le dancefloor jusqu'à 2h avec Annelo'B\n\nUne soirée entre femmes et personnes queer\nPour chanter, danser et se retrouver\nEt 1 € par entrée reversé à La Toile 🏳️‍🌈\n\nVendredi 12 février · L'Atelier, Lyon 9\n\nTague les copines avec qui tu viens 👇\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #soireefilles #karaoke #blindtest"
+  },
+  {
+   "id": "aah-2026-12-16-story-19h",
+   "date": "2026-12-16T19:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-16/16-12_s19_devine.jpg"
+   ]
+  },
+  {
+   "id": "aah-2026-12-17-story-19h",
+   "date": "2026-12-17T19:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-17/17-12_s19_reponse.jpg"
+   ]
+  },
+  {
+   "id": "aah-2026-12-18-story-19h",
+   "date": "2026-12-18T19:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-18/18-12_s19_date.jpg"
+   ]
+  },
+  {
+   "id": "aah-2026-12-19-post",
+   "date": "2026-12-19T11:00:00+01:00",
+   "type": "post",
+   "medias": [
+    "aah/media/2026-12-19/19-12_latoile.jpg"
+   ],
+   "legende": "Une soirée qui a du Cœur 🏳️‍🌈\n\nLe 12 février, chaque entrée reverse 1 € à La Toile\nUne association lyonnaise qui veut ouvrir un accueil de jour pour les personnes trans, non-binaires et les femmes en grande précarité\nL'hygiène, la santé, l'écoute, un accueil sans condition\n\nEt si tu veux aller plus loin\nTu pourras ajouter un don en réservant ta place\n\nTu viens chanter et danser\nEt en même temps, tu aides 💛\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#lyonqueer #soireecaritative #latoile #soireelyon"
+  },
+  {
+   "id": "aah-2026-12-19-story-19h",
+   "date": "2026-12-19T19:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-19/19-12_s19_latoile.jpg"
+   ]
+  },
+  {
+   "id": "aah-2026-12-20-story-19h",
+   "date": "2026-12-20T19:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-20/20-12_s19_vote.jpg"
+   ]
+  }
+ ]
 }
