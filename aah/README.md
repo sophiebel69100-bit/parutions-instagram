@@ -13,3 +13,6 @@ DJ : Annelo'B, Instagram @annelob69 (la mentionner dans les légendes où elle a
 La Toile (vidéo envoyée par Sophie le 15/12) : accueil de jour pour personnes transgenres, non-binaires et femmes cisgenres en grande précarité, en non-mixité ; douche (20 min, adaptée PMR), produits d'hygiène gratuits, accompagnement social global par un travailleur social (séjour, emploi, formation, santé, logement/hébergement), écrivain public, domiciliation (~30 personnes y reçoivent leur courrier), cours de français, activités ; une personne accueillie : « la bouée de sauvetage » ; dons via HelloAsso, défiscalisés à 66 %
 VALIDATION OBLIGATOIRE (15/12) : Sophie valide chaque parution avant publication. Le robot ne publie que les entrées avec "valide": true. Lui présenter visuels + légendes, attendre son accord, puis passer valide à true.
 Lot du blind test : 4 pintes de bière offertes par Théo (15/12) à l'équipe gagnante
+
+## Billetterie (info Sophie 15/12)
+3 périodes de prix : les 50 premières places les moins chères, puis 50 autres, puis le reste. Communication = urgence : prévenir à l'avance de l'heure d'ouverture, « active les notifications », compte à rebours, nombre de places restantes au tarif en cours (seulement avec des chiffres donnés par Sophie), passage d'un palier à l'autre annoncé. Pas de prix tant que Sophie ne les a pas donnés.
