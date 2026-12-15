@@ -2,11 +2,13 @@
 import fs from 'node:fs';
 
 const TOKEN = process.env.IG_TOKEN;
+const PROG = process.env.PROG || 'programmation.json';
+const ATTENDU = process.env.COMPTE || 'sophiebel.neuropraticienne';
 const BASE = 'https://sophiebel69100-bit.github.io/parutions-instagram/';
 const GRAPH = 'https://graph.instagram.com/v22.0';
 const FENETRE_HEURES = 12;
 const MAX_ESSAIS = 3;
-const ETAT = 'etat.json';
+const ETAT = process.env.ETAT || 'etat.json';
 
 if (!TOKEN) { console.log('Pas de token IG_TOKEN : rien à faire'); process.exit(0); }
 const etat = JSON.parse(fs.readFileSync(ETAT, 'utf8'));
@@ -44,8 +46,10 @@ if (Date.now() - Date.parse(etat.refreshedAt || 0) > 7 * 24 * 3600e3) {
 }
 
 const me = await api('GET', '/me', { fields: 'user_id,username' });
+console.log('Compte', me.username);
+if (me.username !== ATTENDU) { console.log(`Mauvais compte : ${me.username} au lieu de ${ATTENDU}, rien n'est publié`); process.exit(0); }
 const IG = '/' + (me.user_id || me.id);
-const prog = await fetch(BASE + 'programmation.json?t=' + Date.now()).then(r => r.json());
+const prog = await fetch(BASE + PROG + '?t=' + Date.now()).then(r => r.json());
 const url = f => BASE + f;
 const estVideo = f => /\.mp4$/i.test(f);
 const maintenant = Date.now();

@@ -21,6 +21,7 @@ jobs:
       - name: Publier en boucle (toutes les 4 minutes pendant 5 h 30)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN_2: ${{ secrets.IG_TOKEN_2 }}
         run: |
           git config user.name "publication-auto"
           git config user.email "publication-auto@users.noreply.github.com"
@@ -28,7 +29,8 @@ jobs:
           while [ "$(date +%s)" -lt "$fin" ]; do
             git pull --rebase -q || true
             node scripts/publier.mjs || echo "erreur publier.mjs"
-            git add etat.json
+            IG_TOKEN="$IG_TOKEN_2" PROG=aah/programmation.json ETAT=aah/etat.json COMPTE=all.about.her.lyon node scripts/publier.mjs || echo "erreur publier.mjs (All About Her)"
+            git add etat.json aah/etat.json
             if ! git diff --cached --quiet; then
               git commit -q -m "État des publications [skip ci]"
               for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
