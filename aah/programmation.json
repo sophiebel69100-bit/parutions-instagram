@@ -19,6 +19,17 @@
    ]
   },
   {
+   "id": "aah-2026-12-17-carrousel",
+   "date": "2026-12-17T18:30:00+01:00",
+   "type": "carrousel",
+   "medias": [
+    "aah/media/2026-12-17/17-12_c1.jpg",
+    "aah/media/2026-12-17/17-12_c2.jpg",
+    "aah/media/2026-12-17/17-12_c3.jpg"
+   ],
+   "legende": "Le programme du 12 février 🎶🎤🪩\n\n20h : blind test en équipe\nViens avec ta bande, ou forme-la sur place\n\nEnsuite : l'écran géant\nLes paroles défilent, toute la salle chante\nPas besoin de bien chanter, juste de chanter fort 😄\n\nEt jusqu'à 2h : le dancefloor avec Annelo'B\n\nGlisse pour tout voir →\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #blindtest #karaoke #annelob"
+  },
+  {
    "id": "aah-2026-12-17-story-19h",
    "date": "2026-12-17T19:00:00+01:00",
    "type": "story",
@@ -50,6 +61,15 @@
    "medias": [
     "aah/media/2026-12-19/19-12_s19_latoile.jpg"
    ]
+  },
+  {
+   "id": "aah-2026-12-20-post",
+   "date": "2026-12-20T11:00:00+01:00",
+   "type": "post",
+   "medias": [
+    "aah/media/2026-12-20/20-12_tague.jpg"
+   ],
+   "legende": "On a toutes ces copines-là 🖤\n\nCelles avec qui on hurle Désenchantée dans la voiture\nCelles qui connaissent toutes les chorégraphies\nCelles qui finissent la soirée pieds nus sur le dancefloor\n\nTague-les en commentaire 👇\nLe 12 février, vous venez ensemble\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #soireefilles #mylenefarmer"
   },
   {
    "id": "aah-2026-12-20-story-19h",
