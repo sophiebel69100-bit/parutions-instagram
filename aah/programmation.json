@@ -3,47 +3,61 @@
  "parutions": [
   {
    "id": "aah-2026-12-16-post",
-   "date": "2026-12-16T18:30:00+01:00",
+   "date": "2026-12-15T18:30:00+01:00",
    "type": "post",
    "medias": [
     "aah/media/2026-12-16/16-12_concept.jpg"
    ],
-   "legende": "Tu attendais une soirée comme ça à Lyon ?\nElle arrive 💛\n\n🎶 20h : blind test, en équipe avec tes copines\n🎤 Ensuite, les paroles sur écran géant, et tout le monde chante\n🪩 Le dancefloor jusqu'à 2h avec Annelo'B @annelob69\n\nUne soirée entre femmes et personnes queer\nPour chanter, danser et se retrouver\nEt 1 € par entrée reversé à La Toile 🏳️‍🌈\n\nVendredi 12 février · L'Atelier, Lyon 9\n\nTague les copines avec qui tu viens 👇\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #soireefilles #karaoke #blindtest"
+   "legende": "Tu attendais une soirée comme ça à Lyon ?\nElle arrive 💛\n\n🎶 20h : blind test, en équipe avec tes copines\n🎤 Ensuite, les paroles sur écran géant, et tout le monde chante\n🪩 Le dancefloor jusqu'à 2h avec Annelo'B @annelob69\n\nUne soirée entre femmes et personnes queer\nPour chanter, danser et se retrouver\nEt 1 € par entrée reversé à La Toile 🏳️‍🌈\n\nVendredi 12 février · L'Atelier, Lyon 9\n\nTague les copines avec qui tu viens 👇\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #soireefilles #karaoke #blindtest",
+   "valide": true
   },
   {
    "id": "aah-2026-12-16-story-19h",
-   "date": "2026-12-16T19:00:00+01:00",
+   "date": "2026-12-15T19:00:00+01:00",
    "type": "story",
    "medias": [
     "aah/media/2026-12-16/16-12_s19_devine.jpg"
-   ]
+   ],
+   "valide": true
   },
   {
    "id": "aah-2026-12-17-carrousel",
-   "date": "2026-12-17T18:30:00+01:00",
+   "date": "2026-12-16T18:30:00+01:00",
    "type": "carrousel",
    "medias": [
     "aah/media/2026-12-17/17-12_c1.jpg",
     "aah/media/2026-12-17/17-12_c2.jpg",
     "aah/media/2026-12-17/17-12_c3.jpg"
    ],
-   "legende": "Le programme du 12 février 🎶🎤🪩\n\n20h : blind test en équipe\nViens avec ta bande, ou forme-la sur place\n\nEnsuite : l'écran géant\nLes paroles défilent, toute la salle chante\nPas besoin de bien chanter, juste de chanter fort 😄\n\nEt jusqu'à 2h : le dancefloor avec Annelo'B @annelob69\n\nGlisse pour tout voir →\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #blindtest #karaoke #annelob"
+   "legende": "Le programme du 12 février 🎶🎤🪩\n\n20h : blind test en équipe\nViens avec ta bande, ou forme-la sur place\n\nEnsuite : l'écran géant\nLes paroles défilent, toute la salle chante\nPas besoin de bien chanter, juste de chanter fort 😄\n\nEt jusqu'à 2h : le dancefloor avec Annelo'B @annelob69\n\nGlisse pour tout voir →\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #blindtest #karaoke #annelob",
+   "valide": true
   },
   {
    "id": "aah-2026-12-17-story-19h",
-   "date": "2026-12-17T19:00:00+01:00",
+   "date": "2026-12-16T19:00:00+01:00",
    "type": "story",
    "medias": [
     "aah/media/2026-12-17/17-12_s19_reponse.jpg"
-   ]
+   ],
+   "valide": true
   },
   {
    "id": "aah-2026-12-18-story-19h",
-   "date": "2026-12-18T19:00:00+01:00",
+   "date": "2026-12-17T19:00:00+01:00",
    "type": "story",
    "medias": [
     "aah/media/2026-12-18/18-12_s19_date.jpg"
-   ]
+   ],
+   "valide": true
+  },
+  {
+   "id": "aah-2026-12-20-story-19h",
+   "date": "2026-12-18T19:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-20/20-12_s19_vote.jpg"
+   ],
+   "valide": true
   },
   {
    "id": "aah-2026-12-19-post",
@@ -52,7 +66,8 @@
    "medias": [
     "aah/media/2026-12-19/19-12_latoile.jpg"
    ],
-   "legende": "Une soirée qui a du Cœur 🏳️‍🌈\n\nLe 12 février, chaque entrée reverse 1 € à La Toile\nL'accueil de jour lyonnais pour les personnes trans, non-binaires et les femmes en grande précarité\nUn lieu en non-mixité, pour celles et ceux qui ne se sentent pas en sécurité ailleurs\n\nLà-bas, on peut prendre une douche, récupérer des produits d'hygiène gratuitement, recevoir son courrier\nÊtre accompagné(e) pour ses papiers, la santé, le logement, l'emploi\nSuivre des cours de français, participer aux activités\nEt surtout, se sentir bien\n\nUne personne accueillie la décrit comme « la bouée de sauvetage » 💛\n\nTu viens chanter et danser\nEt en même temps, tu aides\nSi tu veux aller plus loin, tu pourras ajouter un don en réservant ta place\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#lyonqueer #soireecaritative #latoile #soireelyon"
+   "legende": "Une soirée qui a du Cœur 🏳️‍🌈\n\nLe 12 février, chaque entrée reverse 1 € à La Toile\nL'accueil de jour lyonnais pour les personnes trans, non-binaires et les femmes en grande précarité\nUn lieu en non-mixité, pour celles et ceux qui ne se sentent pas en sécurité ailleurs\n\nLà-bas, on peut prendre une douche, récupérer des produits d'hygiène gratuitement, recevoir son courrier\nÊtre accompagné(e) pour ses papiers, la santé, le logement, l'emploi\nSuivre des cours de français, participer aux activités\nEt surtout, se sentir bien\n\nUne personne accueillie la décrit comme « la bouée de sauvetage » 💛\n\nTu viens chanter et danser\nEt en même temps, tu aides\nSi tu veux aller plus loin, tu pourras ajouter un don en réservant ta place\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#lyonqueer #soireecaritative #latoile #soireelyon",
+   "valide": true
   },
   {
    "id": "aah-2026-12-19-story-19h",
@@ -60,7 +75,8 @@
    "type": "story",
    "medias": [
     "aah/media/2026-12-19/19-12_s19_latoile.jpg"
-   ]
+   ],
+   "valide": true
   },
   {
    "id": "aah-2026-12-20-post",
@@ -69,15 +85,8 @@
    "medias": [
     "aah/media/2026-12-20/20-12_tague.jpg"
    ],
-   "legende": "On a toutes ces copines-là 🖤\n\nCelles avec qui on hurle Désenchantée dans la voiture\nCelles qui connaissent toutes les chorégraphies\nCelles qui finissent la soirée pieds nus sur le dancefloor\n\nTague-les en commentaire 👇\nLe 12 février, vous venez ensemble\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #soireefilles #mylenefarmer"
-  },
-  {
-   "id": "aah-2026-12-20-story-19h",
-   "date": "2026-12-20T19:00:00+01:00",
-   "type": "story",
-   "medias": [
-    "aah/media/2026-12-20/20-12_s19_vote.jpg"
-   ]
+   "legende": "On a toutes ces copines-là 🖤\n\nCelles avec qui on hurle Désenchantée dans la voiture\nCelles qui connaissent toutes les chorégraphies\nCelles qui finissent la soirée pieds nus sur le dancefloor\n\nTague-les en commentaire 👇\nLe 12 février, vous venez ensemble\n\n🔔 Abonne-toi pour être prévenue dès l'ouverture des places\n\n#soireelyon #lyonqueer #soireefilles #mylenefarmer",
+   "valide": true
   }
  ]
 }
