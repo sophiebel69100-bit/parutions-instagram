@@ -16,3 +16,4 @@ Lot du blind test : 4 pintes de bière offertes par Théo (15/12) à l'équipe g
 
 ## Billetterie (info Sophie 15/12)
 3 périodes de prix : les 50 premières places les moins chères, puis 50 autres, puis le reste. Communication = urgence : prévenir à l'avance de l'heure d'ouverture, « active les notifications », compte à rebours, nombre de places restantes au tarif en cours (seulement avec des chiffres donnés par Sophie), passage d'un palier à l'autre annoncé. Pas de prix tant que Sophie ne les a pas donnés.
+Ouverture billetterie 18/12 : 20h story annonce, 22h publication (lien + 3 prix dans la LÉGENDE uniquement, jamais l'URL sur l'image) + story « C'est ouvert ». Sophie met le lien dans la bio à 22h.
