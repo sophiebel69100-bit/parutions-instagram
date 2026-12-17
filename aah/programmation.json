@@ -61,6 +61,25 @@
    "valide": true
   },
   {
+   "id": "aah-2026-12-18-post-22h-ouvert",
+   "date": "2026-12-18T12:30:00+01:00",
+   "type": "post",
+   "medias": [
+    "aah/media/2026-12-18/18-12_p22_ouvert.jpg"
+   ],
+   "valide": false,
+   "legende": "C'est ouvert 🎟️\n\nLa billetterie de All About Her est en ligne\nVendredi 12 février · 20h – 2h · L'Atelier, Lyon 9\n\n🎟️ 3 tarifs : les 50 premières places sont les moins chères, puis 50 places au 2e tarif, puis la suite\n🧀 Les planches charcuterie fromage se réservent en même temps que ta place\n🏳️‍🌈 1 € par entrée pour La Toile, et tu peux ajouter un don si tu le souhaites\n\nBlind test, écran géant pour chanter toutes ensemble, dancefloor avec Annelo'B @annelob69\n\nTague les copines qui viennent avec toi 👇\n\n👉 Réserve ta place, lien en bio\n\n#soireelyon #lyonqueer #soireefilles #blindtest #karaoke"
+  },
+  {
+   "id": "aah-2026-12-18-story-22h-ouvert",
+   "date": "2026-12-18T12:35:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-18/18-12_s22_ouvert.jpg"
+   ],
+   "valide": false
+  },
+  {
    "id": "aah-2026-12-18-reel-programme",
    "date": "2026-12-18T18:30:00+01:00",
    "type": "reel",
@@ -68,7 +87,7 @@
     "aah/media/2026-12-18/18-12_reel_programme.mp4"
    ],
    "valide": true,
-   "legende": "Le 12 février, ta soirée en 4 temps ✨\n\n🧀 20h : les planches charcuterie fromage à partager (à réserver avec ta place)\n🎶 Le blind test entre copines, 4 pintes pour l'équipe gagnante 🏆\n🪩 22h – 2h : le dancefloor avec Annelo'B @annelob69\n🎤 Et l'écran géant pour chanter toutes ensemble\n\nTu viens avec qui ? Tague-la 👇\n\n🎟️ Les 50 premières places seront les moins chères\n🔔 Abonne-toi pour être prévenue dès l'ouverture\n\n#soireelyon #lyonqueer #blindtest #karaoke #soireefilles"
+   "legende": "Le 12 février, ta soirée en 4 temps ✨\n\n🧀 20h : les planches charcuterie fromage à partager (à réserver avec ta place)\n🎶 Le blind test entre copines, 4 pintes pour l'équipe gagnante 🏆\n🪩 22h – 2h : le dancefloor avec Annelo'B @annelob69\n🎤 Et l'écran géant pour chanter toutes ensemble\n\nTu viens avec qui ? Tague-la 👇\n\n🎟️ La billetterie est ouverte, les 50 premières places sont les moins chères\n👉 Réserve ta place, lien en bio\n\n#soireelyon #lyonqueer #blindtest #karaoke #soireefilles"
   },
   {
    "id": "aah-2026-12-20-story-19h",
@@ -80,41 +99,13 @@
    "valide": true
   },
   {
-   "id": "aah-2026-12-18-story-20h-annonce",
-   "date": "2026-12-18T20:00:00+01:00",
-   "type": "story",
-   "medias": [
-    "aah/media/2026-12-18/18-12_s20_billetterie22h.jpg"
-   ],
-   "valide": false
-  },
-  {
-   "id": "aah-2026-12-18-story-22h-ouvert",
-   "date": "2026-12-18T22:00:00+01:00",
-   "type": "story",
-   "medias": [
-    "aah/media/2026-12-18/18-12_s22_ouvert.jpg"
-   ],
-   "valide": false
-  },
-  {
-   "id": "aah-2026-12-18-post-22h-ouvert",
-   "date": "2026-12-18T22:00:00+01:00",
-   "type": "post",
-   "medias": [
-    "aah/media/2026-12-18/18-12_p22_ouvert.jpg"
-   ],
-   "valide": false,
-   "legende": "C'est ouvert 🎟️\n\nLa billetterie de All About Her est en ligne\nVendredi 12 février · 20h – 2h · L'Atelier, Lyon 9\n\n🎟️ 3 tarifs : les 50 premières places sont les moins chères, puis 50 places au 2e tarif, puis la suite\n🧀 Les planches charcuterie fromage se réservent en même temps que ta place\n🏳️‍🌈 1 € par entrée pour La Toile, et tu peux ajouter un don si tu le souhaites\n\nBlind test, écran géant pour chanter toutes ensemble, dancefloor avec Annelo'B @annelob69\n\nTague les copines qui viennent avec toi 👇\n\n👉 Réserve ta place, lien en bio\n\n#soireelyon #lyonqueer #soireefilles #blindtest #karaoke"
-  },
-  {
    "id": "aah-2026-12-19-post",
    "date": "2026-12-19T11:00:00+01:00",
    "type": "post",
    "medias": [
     "aah/media/2026-12-19/19-12_latoile.jpg"
    ],
-   "legende": "Une soirée qui a du Cœur 🏳️‍🌈\n\nLe 12 février, chaque entrée reverse 1 € à La Toile\nL'accueil de jour lyonnais pour les personnes trans, non-binaires et les femmes en grande précarité\nUn lieu en non-mixité, pour celles et ceux qui ne se sentent pas en sécurité ailleurs\n\nLà-bas, on peut prendre une douche, récupérer des produits d'hygiène gratuitement, recevoir son courrier\nÊtre accompagné(e) pour ses papiers, la santé, le logement, l'emploi\nSuivre des cours de français, participer aux activités\nEt surtout, se sentir bien\n\nUne personne accueillie la décrit comme « la bouée de sauvetage » 💛\n\nTu viens chanter et danser\nEt en même temps, tu aides\nSi tu veux aller plus loin, tu pourras ajouter un don en réservant ta place\n\n🎟️ Les 50 premières places seront les moins chères\n🔔 Abonne-toi pour être prévenue dès l'ouverture\n\n#lyonqueer #soireecaritative #latoile #soireelyon",
+   "legende": "Une soirée qui a du Cœur 🏳️‍🌈\n\nLe 12 février, chaque entrée reverse 1 € à La Toile\nL'accueil de jour lyonnais pour les personnes trans, non-binaires et les femmes en grande précarité\nUn lieu en non-mixité, pour celles et ceux qui ne se sentent pas en sécurité ailleurs\n\nLà-bas, on peut prendre une douche, récupérer des produits d'hygiène gratuitement, recevoir son courrier\nÊtre accompagné(e) pour ses papiers, la santé, le logement, l'emploi\nSuivre des cours de français, participer aux activités\nEt surtout, se sentir bien\n\nUne personne accueillie la décrit comme « la bouée de sauvetage » 💛\n\nTu viens chanter et danser\nEt en même temps, tu aides\nSi tu veux aller plus loin, tu pourras ajouter un don en réservant ta place\n\n🎟️ La billetterie est ouverte, les 50 premières places sont les moins chères\n👉 Réserve ta place, lien en bio\n\n#lyonqueer #soireecaritative #latoile #soireelyon",
    "valide": true
   },
   {
@@ -133,7 +124,7 @@
    "medias": [
     "aah/media/2026-12-20/20-12_tague.jpg"
    ],
-   "legende": "On a toutes ces copines-là 🖤\n\nCelles avec qui on hurle Désenchantée dans la voiture\nCelles qui connaissent toutes les chorégraphies\nCelles qui finissent la soirée pieds nus sur le dancefloor\n\nTague-les en commentaire 👇\nLe 12 février, vous venez ensemble\n\n🎟️ Les 50 premières places seront les moins chères\n🔔 Abonne-toi pour être prévenue dès l'ouverture\n\n#soireelyon #lyonqueer #soireefilles #mylenefarmer",
+   "legende": "On a toutes ces copines-là 🖤\n\nCelles avec qui on hurle Désenchantée dans la voiture\nCelles qui connaissent toutes les chorégraphies\nCelles qui finissent la soirée pieds nus sur le dancefloor\n\nTague-les en commentaire 👇\nLe 12 février, vous venez ensemble\n\n🎟️ La billetterie est ouverte, les 50 premières places sont les moins chères\n👉 Réserve ta place, lien en bio\n\n#soireelyon #lyonqueer #soireefilles #mylenefarmer",
    "valide": true
   }
  ]
