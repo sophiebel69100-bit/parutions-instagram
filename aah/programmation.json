@@ -80,15 +80,6 @@
    "valide": true
   },
   {
-   "id": "aah-2026-12-18-story-20h-plus14",
-   "date": "2026-12-18T20:00:00+01:00",
-   "type": "story",
-   "medias": [
-    "aah/media/2026-12-18/18-12_s20_plus14.jpg"
-   ],
-   "valide": false
-  },
-  {
    "id": "aah-2026-12-19-post",
    "date": "2026-12-19T11:00:00+01:00",
    "type": "carrousel",
