@@ -93,6 +93,15 @@
    "valide": true
   },
   {
+   "id": "aah-2026-12-19-story-12h-latoile",
+   "date": "2026-12-19T12:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-19/19-12_s12_latoile.jpg"
+   ],
+   "valide": false
+  },
+  {
    "id": "aah-2026-12-19-story-19h",
    "date": "2026-12-19T19:00:00+01:00",
    "type": "story",
