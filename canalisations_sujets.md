@@ -195,3 +195,11 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - (11/12) Sophie : ARRÊTER la mer, la rivière et toujours les mêmes images → puiser dans TOUTE la banque (~150 photos et vidéos) ; au plus 1 photo d'eau (mer, rivière, plage) par semaine ; choisir d'abord les photos jamais ou rarement utilisées
 - (13/12) CABINET ANNULÉ par Sophie (« ça ne me fait pas vibrer ») : plus aucune annonce ni appel au cabinet (stories agenda des 12 et 14/12 retirées, rien en janvier). Elle garde les Séances à domicile et la Balade Méditative
 - (13/12) Token Instagram invalidé par Meta le 12/12 vers 10h (session changée) : rien publié du 12/12 11h au 13/12 ; publication livre du 12/12 déplacée au mar 15/12 11h
+
+## STORIES — NOUVELLE FORMULE (21/12, validée par Sophie)
+- 1 story par jour (18h), plus de cartes texte pastel
+- Vraie photo ou vraie vidéo de la banque en plein écran, lumière chaude, texte court en bas (Ubuntu), signature SOPHIE BEL
+- Rendez-vous : lundi ce que je vis · mercredi phrase de mon livre (citation exacte) · vendredi petit jeu (réponse le lendemain) · dimanche ce que j'ai appris
+- Jamais inventer : uniquement le livre ou ce que Sophie a dit
+- Offre visio 15 min ANNULÉE : ne plus jamais l'utiliser (CTA = livre)
+- Veille Instagram à refaire chaque semaine et ajuster
