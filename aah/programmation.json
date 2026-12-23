@@ -201,7 +201,7 @@
    "medias": [
     "aah/media/2026-12-26/a26_methode_1.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2026-12-26-story-methode-2",
@@ -210,7 +210,7 @@
    "medias": [
     "aah/media/2026-12-26/a26_methode_2.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2026-12-26-story-methode-3",
@@ -219,7 +219,7 @@
    "medias": [
     "aah/media/2026-12-26/a26_methode_3.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2026-12-26-story-19h",
@@ -285,7 +285,7 @@
    "medias": [
     "aah/media/2026-12-29/a29_methode_1.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2026-12-29-story-methode-2",
@@ -294,7 +294,7 @@
    "medias": [
     "aah/media/2026-12-29/a29_methode_2.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2026-12-29-story-methode-3",
@@ -303,7 +303,7 @@
    "medias": [
     "aah/media/2026-12-29/a29_methode_3.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2026-12-29-story-19h",
@@ -388,7 +388,7 @@
    "medias": [
     "aah/media/2027-01-02/a02_methode_1.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2027-01-02-story-methode-2",
@@ -397,7 +397,7 @@
    "medias": [
     "aah/media/2027-01-02/a02_methode_2.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2027-01-02-story-methode-3",
@@ -406,7 +406,7 @@
    "medias": [
     "aah/media/2027-01-02/a02_methode_3.jpg"
    ],
-   "valide": false
+   "valide": true
   },
   {
    "id": "aah-2027-01-02-story-19h",
