@@ -221,6 +221,25 @@
     "aah/media/2026-12-27/a27_s.jpg"
    ],
    "valide": true
+  },
+  {
+   "id": "aah-2026-12-28-post",
+   "date": "2026-12-28T11:00:00+01:00",
+   "type": "post",
+   "medias": [
+    "aah/media/2026-12-28/a28_f.jpg"
+   ],
+   "valide": false,
+   "legende": "Les planches à partager 🧀\n\nDe 20h à 22h, pendant le blind test\nUne planche pour 4, à picorer entre copines\n\nAu choix :\n🧀 Charcuterie fromage\n🥕 Végétarienne\n\n21 € la planche pour 4 personnes\n\n⚠️ Les planches sont uniquement sur réservation, avant la soirée\nAucune planche ne sera proposée sur place sans réservation\n\nTu réserves ta planche en même temps que ta place, ou après si tu as déjà ton billet\n\n👉 Réserve ta place et ta planche, lien en bio\n\nTague celles avec qui tu partages ta planche 👇\n\n#soireelyon #lyonqueer #soireefilles #blindtest #planche #apero"
+  },
+  {
+   "id": "aah-2026-12-28-story-19h",
+   "date": "2026-12-28T19:00:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-28/a28_s.jpg"
+   ],
+   "valide": false
   }
  ]
 }
