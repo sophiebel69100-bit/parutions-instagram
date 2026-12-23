@@ -203,3 +203,20 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 - Jamais inventer : uniquement le livre ou ce que Sophie a dit
 - Offre visio 15 min ANNULÉE : ne plus jamais l'utiliser (CTA = livre)
 - Veille Instagram à refaire chaque semaine et ajuster
+
+## MÉTHODE D'ACCROCHE (23/12, demandée par Sophie, d'après une créatrice à 40k abonnés)
+Pyramide (dans l'ordre) :
+1. Certitude : en 2 secondes, on sait ce qu'on va apprendre, obtenir ou ressentir
+2. Familiarité : mêmes formats récurrents, mêmes couleurs, même typo (charte Sophie Bel / charte AAH)
+3. Connexion : partager ce qui sert l'image + prendre position (pas de contenu tiède)
+4. Transformation : on suit parce que ça fait avancer sa vie
+
+Structure de chaque parution / reel :
+1. Hook = une SITUATION VÉCUE, pas un sujet (« J'ai passé des années à… » plutôt que « 3 astuces pour… »)
+2. Phrase de rétention juste après le hook, au choix : identification (« si tu… cette vidéo est pour toi »), urgence (« avant de… écoute ça »), coût (« ce que ça te coûte… »), erreur (remettre en question une habitude)
+3. Ce que le problème coûte (concret)
+4. Le déclic : remettre en question ce qu'on croyait
+5. La solution actionnable, puis le résultat
+Phrase de projection glissée naturellement au début : contexte + lien avec le sujet (vécu de Sophie, son livre) — jamais « Hello, moi c'est Sophie »
+Appel à l'action : un seul ; possible « Commente [MOT] et je t'envoie… » (Sophie répond elle-même)
+Toujours : ne rien inventer, ton simple et humain, pas de vocabulaire perché

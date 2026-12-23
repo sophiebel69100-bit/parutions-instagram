@@ -19,3 +19,6 @@ Lot du blind test : 4 pintes de bière offertes par Théo (15/12) à l'équipe g
 Ouverture billetterie 18/12 : 20h story annonce, 22h publication (lien + 3 prix dans la LÉGENDE uniquement, jamais l'URL sur l'image) + story « C'est ouvert ». Sophie met le lien dans la bio à 22h.
 BILLETTERIE OUVERTE le 17/12 au soir sur Shotgun (un jour plus tôt). Appel désormais : « Réserve ta place, lien en bio ». 1er tarif annoncé 11,99 € (à confirmer). L'annonce 20h du 18/12 est supprimée ; la publication « C'est ouvert » avance au 18/12 12h30.
 Billetterie : https://shotgun.live/fr/events/all-about-her-vendredi-12-fevrier-a-l-atelier-lyon-9eme (L'Atelier by une Faim d'Apprendre, 24 av. Joannès Masset, métro Gorge de Loup ; adultes, pièce d'identité)
+
+## Méthode d'accroche (23/12)
+Même méthode que canalisations_sujets.md : hook = situation vécue, phrase de rétention, coût, déclic, solution, un seul CTA ; formats/couleurs récurrents ; prendre position.
