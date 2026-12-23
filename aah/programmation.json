@@ -222,6 +222,18 @@
    "valide": true
   },
   {
+   "id": "aah-2026-12-26-carrousel-methode",
+   "date": "2026-12-26T14:00:00+01:00",
+   "type": "carrousel",
+   "medias": [
+    "aah/media/2026-12-26/a26_carrousel_1.jpg",
+    "aah/media/2026-12-26/a26_carrousel_2.jpg",
+    "aah/media/2026-12-26/a26_carrousel_3.jpg"
+   ],
+   "valide": true,
+   "legende": "Les soirées entre filles à Lyon ? Il n'y en a quasiment plus\nSi toi aussi tu cherches où sortir entre copines, cette publication est pour toi\n\nCombien de vendredis sur ton canapé, faute d'un lieu où tu te sens bien ?\nAlors on a créé le nôtre 💛\n\nAll About Her · Vendredi 12 février · L'Atelier Lyon 9\nBlind test · Karaoké géant · Dancefloor\n\n🎟️ Regular ticket à 13,99 €, places limitées\n👉 Réserve ta place, lien en bio\n\n#soireelyon #lyonqueer #soireefilles #AllAboutHer"
+  },
+  {
    "id": "aah-2026-12-26-story-19h",
    "date": "2026-12-26T19:00:00+01:00",
    "type": "story",
@@ -304,6 +316,18 @@
     "aah/media/2026-12-29/a29_methode_3.jpg"
    ],
    "valide": true
+  },
+  {
+   "id": "aah-2026-12-29-carrousel-methode",
+   "date": "2026-12-29T14:00:00+01:00",
+   "type": "carrousel",
+   "medias": [
+    "aah/media/2026-12-29/a29_carrousel_1.jpg",
+    "aah/media/2026-12-29/a29_carrousel_2.jpg",
+    "aah/media/2026-12-29/a29_carrousel_3.jpg"
+   ],
+   "valide": true,
+   "legende": "Si la première soirée est remplie, All About Her devient mensuelle\nTu veux des soirées filles tous les mois ? Cette publication est pour toi\n\nL'erreur : attendre la dernière minute pour réserver\nUne soirée qui démarre, c'est vous qui la faites exister\n\nPrends ta place et tague 2 copines 👇\n\n🎟️ Regular ticket à 13,99 €, places limitées\n👉 Réserve ta place, lien en bio\n\n#soireelyon #lyonqueer #soireefilles #AllAboutHer"
   },
   {
    "id": "aah-2026-12-29-story-19h",
@@ -407,6 +431,18 @@
     "aah/media/2027-01-02/a02_methode_3.jpg"
    ],
    "valide": true
+  },
+  {
+   "id": "aah-2027-01-02-carrousel-methode",
+   "date": "2027-01-02T14:00:00+01:00",
+   "type": "carrousel",
+   "medias": [
+    "aah/media/2027-01-02/a02_carrousel_1.jpg",
+    "aah/media/2027-01-02/a02_carrousel_2.jpg",
+    "aah/media/2027-01-02/a02_carrousel_3.jpg"
+   ],
+   "valide": true,
+   "legende": "Tu connais Désenchantée par cœur… et tu la chantes fort, même faux 🎤\nAlors cette publication est pour toi\n\nAu blind test, ce n'est pas la plus calée qui gagne\nC'est la plus rapide : tu buzzes direct sur ton téléphone 👍\n\nForme ton équipe dès maintenant\n4 pintes offertes à l'équipe gagnante 🍺\nTague tes coéquipières 👇\n\n🎟️ Regular ticket à 13,99 €, places limitées\n👉 Réserve ta place, lien en bio\n\n#blindtest #soireelyon #lyonqueer #soireefilles #AllAboutHer"
   },
   {
    "id": "aah-2027-01-02-story-19h",
