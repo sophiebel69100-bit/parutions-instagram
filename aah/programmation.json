@@ -139,14 +139,14 @@
    "valide": true
   },
   {
-   "id": "aah-2026-12-23-post",
+   "id": "aah-2026-12-23-jeu-noel",
    "date": "2026-12-23T18:30:00+01:00",
    "type": "post",
    "medias": [
-    "aah/media/2026-12-23/a23_f.jpg"
+    "aah/media/2026-12-23/aah23_jeu_feed.jpg"
    ],
    "valide": true,
-   "legende": "Les tubes qu'on rêve de hurler sur l'écran géant 🎤\n\n🖤 Désenchantée · Mylène Farmer\n🙏 Like a Prayer · Madonna\n💙 Believe · Cher\n💚 Toxic · Britney Spears\n👯‍♀️ Girls Just Want to Have Fun · Cyndi Lauper\n\nEt Toi, lequel tu ajoutes à la liste ? Dis-le en commentaire 👇\n\n🎟️ 1er tarif à 11,99 € pour les 50 premières places, ensuite le prix monte\n👉 Réserve ta place, lien en bio\n\n#karaoke #lyonqueer #mylenefarmer #madonna #soireelyon"
+   "legende": "🎄 JEU DE NOËL : invite ta copine en VIP\n\nCette année, ton cadeau de Noël pour elle, c'est une soirée 🎁\n\nPrends ta place pour All About Her avant le 31 décembre\nEt tu peux gagner la place de ta copine 💛\n\nSa place VIP :\n🎟️ L'entrée offerte\n🚪 Le coupe-file, pas d'attente\n🥂 Un verre offert\n\nPour participer :\n1️⃣ Prends ta place avant le 31 décembre minuit (lien en bio)\n2️⃣ Tague en commentaire la copine que tu veux inviter\n3️⃣ Abonne-toi à @all.about.her.lyon\n\n✨ Tirage au sort le 1er janvier parmi les participantes qui ont pris leur place, annonce en story\nTu as déjà ta place ? Tu participes aussi, il te suffit de taguer ta copine 😉\n\n🫰 All About Her, la soirée entre filles et personnes queer à Lyon\nVendredi 12 février 2027, de 20h à 2h\n📍 L'Atelier, Lyon 9 (métro Gorge de Loup)\n🎶 Blind test · 🎤 Karaoké géant · 🪩 Dancefloor avec Annelo'B @annelob69\n💛 1 € par entrée reversé à La Toile\n\n🎟️ Billetterie, lien en bio\n\nJeu non sponsorisé, ni géré, ni associé à Instagram.\n\n#jeuconcours #jeudenoel #cadeaudenoel #lyon #soireelyon #lyonqueer #soireefilles #AllAboutHer"
   },
   {
    "id": "aah-2026-12-23-story-19h",
@@ -156,6 +156,15 @@
     "aah/media/2026-12-23/a23_s.jpg"
    ],
    "valide": true
+  },
+  {
+   "id": "aah-2026-12-23-jeu-noel-story",
+   "date": "2026-12-23T19:30:00+01:00",
+   "type": "story",
+   "medias": [
+    "aah/media/2026-12-23/aah23_jeu_story.jpg"
+   ],
+   "valide": false
   },
   {
    "id": "aah-2026-12-24-story-19h",
@@ -184,6 +193,16 @@
     "aah/media/2026-12-25/a25_s.jpg"
    ],
    "valide": true
+  },
+  {
+   "id": "aah-2026-12-26-post-tubes",
+   "date": "2026-12-26T11:00:00+01:00",
+   "type": "post",
+   "medias": [
+    "aah/media/2026-12-23/a23_f.jpg"
+   ],
+   "valide": true,
+   "legende": "Les tubes qu'on rêve de hurler sur l'écran géant 🎤\n\n🖤 Désenchantée · Mylène Farmer\n🙏 Like a Prayer · Madonna\n💙 Believe · Cher\n💚 Toxic · Britney Spears\n👯‍♀️ Girls Just Want to Have Fun · Cyndi Lauper\n\nEt Toi, lequel tu ajoutes à la liste ? Dis-le en commentaire 👇\n\n🎟️ 1er tarif à 11,99 € pour les 50 premières places, ensuite le prix monte\n👉 Réserve ta place, lien en bio\n\n#karaoke #lyonqueer #mylenefarmer #madonna #soireelyon"
   },
   {
    "id": "aah-2026-12-26-story-19h",
