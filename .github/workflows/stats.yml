@@ -12,9 +12,9 @@ jobs:
         with: { node-version: 20 }
       - name: Sophie Bel
         env: { IG_TOKEN: "${{ secrets.IG_TOKEN }}", NOM: sophiebel }
-        run: node scripts/stats.mjs >> $GITHUB_STEP_SUMMARY || true
+        run: node scripts/stats.mjs | tee -a $GITHUB_STEP_SUMMARY || true
       - name: All About Her
         env: { IG_TOKEN: "${{ secrets.IG_TOKEN_2 }}", NOM: allabouther }
-        run: node scripts/stats.mjs >> $GITHUB_STEP_SUMMARY || true
+        run: node scripts/stats.mjs | tee -a $GITHUB_STEP_SUMMARY || true
       - uses: actions/upload-artifact@v4
         with: { name: bilan, path: bilan/, retention-days: 30 }
