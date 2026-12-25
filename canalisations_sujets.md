@@ -220,3 +220,8 @@ Structure de chaque parution / reel :
 Phrase de projection glissée naturellement au début : contexte + lien avec le sujet (vécu de Sophie, son livre) — jamais « Hello, moi c'est Sophie »
 Appel à l'action : un seul ; possible « Commente [MOT] et je t'envoie… » (Sophie répond elle-même)
 Toujours : ne rien inventer, ton simple et humain, pas de vocabulaire perché
+
+## BILAN DU 25/12 (validé par Sophie pour Sophie Bel)
+- Ce qui marche : vécu + extraits du livre, carrousels → à privilégier
+- Reels de canalisation : moins performants → espacer (1 par semaine maximum pour l'instant)
+- Faire circuler : partage de chaque publication en story + Facebook perso de Sophie
