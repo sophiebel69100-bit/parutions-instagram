@@ -161,10 +161,10 @@
    "date": "2026-12-25T11:00:00+01:00",
    "type": "post",
    "medias": [
-    "aah/media/2026-12-25/a25_f.jpg"
+    "aah/media/2026-12-25/a25_voeux.jpg"
    ],
    "valide": true,
-   "legende": "Joyeux Noël 🎄\n\nTu cherches encore un cadeau pour ta meilleure amie ?\nUne soirée à chanter et danser ensemble, le vendredi 12 février 🎁\n\nBlind test, écran géant, dancefloor avec Annelo'B @annelob69\nEt 1 € par entrée pour La Toile 🏳️‍🌈\n\nTague celle à qui tu l'offrirais 👇\n\n🎟️ Les 50 Early tickets sont partis 🔥 Regular ticket à 13,99 €, places limitées\n👉 Réserve ta place, lien en bio\n\n#joyeuxnoel #ideecadeau #soireelyon #lyonqueer"
+   "legende": "Joyeux Noël à toutes 🎄✨\n\nQue cette journée soit pleine de rires, de chansons et de douceur\n\nMerci d'être déjà là pour la toute première All About Her 💛\nOn se retrouve le 12 février 🪩\n\n#joyeuxnoel #noel #AllAboutHer #lyonqueer"
   },
   {
    "id": "aah-2026-12-25-story-reponse",
@@ -172,15 +172,6 @@
    "type": "story",
    "medias": [
     "aah/media/2026-12-25/a25_reponse.jpg"
-   ],
-   "valide": true
-  },
-  {
-   "id": "aah-2026-12-25-story-19h",
-   "date": "2026-12-25T19:00:00+01:00",
-   "type": "story",
-   "medias": [
-    "aah/media/2026-12-25/a25_soldout.jpg"
    ],
    "valide": true
   },
