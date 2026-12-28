@@ -22,3 +22,9 @@ Billetterie : https://shotgun.live/fr/events/all-about-her-vendredi-12-fevrier-a
 
 ## Méthode d'accroche (23/12)
 Même méthode que canalisations_sujets.md : hook = situation vécue, phrase de rétention, coût, déclic, solution, un seul CTA ; formats/couleurs récurrents ; prendre position.
+
+## Planning croissance rapide (choisi le 28/12, à partir du 04/01 jusqu'au 12/02)
+- Lundi : reel + 3 stories · Mardi : carrousel + 3 stories · Mercredi : carrousel + 5 stories
+- Jeudi : reel + carrousel + 3 stories · Vendredi : reel + 5 stories · Samedi : carrousel + 3 stories · Dimanche : repos
+- Reels avec les vraies vidéos d'Annelo'B (Gay Pride et Fête de la musique, rue près de L'Étoile Opéra, MKB) : Sophie autorise toutes ces images et vidéos, visages compris
+- Sources vidéo gardées hors dépôt (conteneur) : /home/claude/aah_videos
