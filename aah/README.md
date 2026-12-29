@@ -29,4 +29,4 @@ Même méthode que canalisations_sujets.md : hook = situation vécue, phrase de 
 - Reels avec les vraies vidéos d'Annelo'B (Gay Pride et Fête de la musique, rue près de L'Étoile Opéra, MKB) : Sophie autorise toutes ces images et vidéos, visages compris
 - Sources vidéo gardées hors dépôt (conteneur) : /home/claude/aah_videos
 - (28/12) Vidéos d'Annelo'B : rien de plus à venir. 1 seul reel Annelo'B par semaine, le lundi, étalés jusqu'au 12/02 (04/01 coulisses, 11/01 chez Annelo'B, 18/01 platines, 25/01 vue de la scène, 01/02 la rue, 08/02 de la rue à L'Atelier). Les 2 autres reels de la semaine (jeudi, vendredi) = vidéos de Sophie face caméra et des filles qui disent pourquoi elles viennent (à recevoir)
-- (29/12) Toujours dire « karaoké en cœur ❤️ » (jamais « karaoké » seul) : pas de micro ni de petits papiers, on chante toutes ensemble devant l'écran géant. Hashtag #chanterensemble au lieu de #karaoke
+- (29/12) Formule validée : « Chantons en cœur au karaoké géant » (jamais « karaoké » seul) : pas de micro ni de petits papiers, on chante toutes ensemble devant l'écran géant. Hashtag #chanterensemble au lieu de #karaoke
