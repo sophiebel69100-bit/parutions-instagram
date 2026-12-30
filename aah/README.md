@@ -32,3 +32,4 @@ Même méthode que canalisations_sujets.md : hook = situation vécue, phrase de 
 - (29/12) NE PLUS JAMAIS utiliser le mot « karaoké ». Insister sur : toutes ensemble, à pleine voix, sur les mêmes refrains. Ce n est PAS un moment à part : les titres chantés ensemble sont éparpillés tout au long de la soirée, pendant le dancefloor : pas de micro ni de petits papiers, on chante toutes ensemble devant l'écran géant. Hashtag #chanterensemble au lieu de #karaoke
 - (29/12) Sur toutes les parutions qui montrent la foule qui chante : redire « Le 12 février, ce sera exactement ça : toutes ensemble, à pleine voix, sur les mêmes refrains ❤️ » (pas sur les stories)
 - (30/12) Pas d'émoji micro 🎤 dans les légendes (on ne chante pas au micro) : utiliser 🎶
+- (30/12) Compte Instagram de La Toile : @latoile.accueil (à taguer à chaque mention)
