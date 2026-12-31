@@ -434,6 +434,15 @@
       "valide": true
     },
     {
+      "id": "aah-2026-12-31-story-pov-resolutions",
+      "date": "2026-12-31T16:30:00+01:00",
+      "type": "story",
+      "medias": [
+        "aah/media/2026-12-31/a31_story_pov_resolutions.mp4"
+      ],
+      "valide": true
+    },
+    {
       "id": "aah-2026-12-30-reel-17h",
       "date": "2026-12-31T17:00:00+01:00",
       "type": "reel",
