@@ -33,3 +33,4 @@ Même méthode que canalisations_sujets.md : hook = situation vécue, phrase de 
 - (29/12) Sur toutes les parutions qui montrent la foule qui chante : redire « Le 12 février, ce sera exactement ça : toutes ensemble, à pleine voix, sur les mêmes refrains ❤️ » (pas sur les stories)
 - (30/12) Pas d'émoji micro 🎤 dans les légendes (on ne chante pas au micro) : utiliser 🎶
 - (30/12) Compte Instagram de La Toile : @latoile.accueil (à taguer à chaque mention)
+- (31/12) Jeu blind test émojis publié le 31/12 : réponses Umbrella (Rihanna), ...Baby One More Time (Britney Spears), Single Ladies (Beyoncé), Mamma Mia (ABBA). 1 place à gagner, tirage parmi les bonnes réponses, annonce en story dim. 10/01
