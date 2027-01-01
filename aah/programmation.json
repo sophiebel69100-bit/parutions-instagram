@@ -608,7 +608,7 @@
       "medias": [
         "aah/media/2027-01-02/a02_reponse_blindtest.jpg"
       ],
-      "valide": false
+      "valide": true
     },
     {
       "id": "aah-2027-01-02-post",
