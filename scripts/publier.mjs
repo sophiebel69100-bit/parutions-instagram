@@ -45,8 +45,8 @@ if (Date.now() - Date.parse(etat.refreshedAt || 0) > 7 * 24 * 3600e3) {
   } catch (e) { console.log('Renouvellement du token impossible pour l’instant'); }
 }
 
-const me = await api('GET', '/me', { fields: 'user_id,username' });
-console.log('Compte', me.username);
+const me = await api('GET', '/me', { fields: 'user_id,username,followers_count' });
+console.log('Compte', me.username, me.followers_count ?? '?', 'abonnés');
 if (me.username !== ATTENDU) { console.log(`Mauvais compte : ${me.username} au lieu de ${ATTENDU}, rien n'est publié`); process.exit(0); }
 const IG = '/' + (me.user_id || me.id);
 const prog = await fetch(BASE + PROG + '?t=' + Date.now()).then(r => r.json());
@@ -58,7 +58,10 @@ for (const p of prog.parutions || []) {
   if (process.env.VALIDATION === '1' && p.valide !== true) continue; // en attente de validation par Sophie
   if (etat.published[p.id]) continue;
   const t = Date.parse(p.date);
-  if (isNaN(t) || t < debut || t > maintenant || maintenant - t > FENETRE_HEURES * 3600e3) continue;
+  // Reels d'essai : Instagram les autorise à partir de 200 abonnés ; on attend jusqu'à 7 jours
+  const fenetre = p.essai ? 7 * 24 : FENETRE_HEURES;
+  if (isNaN(t) || t < debut || t > maintenant || maintenant - t > fenetre * 3600e3) continue;
+  if (p.essai && typeof me.followers_count === 'number' && me.followers_count < 200) { console.log('EN ATTENTE (moins de 200 abonnés)', p.id); continue; }
   if ((etat.essais[p.id] || 0) >= MAX_ESSAIS) continue;
   etat.essais[p.id] = (etat.essais[p.id] || 0) + 1;
   sauver();

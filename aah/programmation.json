@@ -543,6 +543,21 @@
       "legende": "En 2027, on fait la fête et on fait du bien 💛\n\nAll About Her, c'est une soirée qui a du Cœur\n1 € par entrée est reversé à La Toile @latoile.accueil 🏳️‍🌈\n\nLa Toile, c'est l'accueil de jour lyonnais pour les personnes trans, non-binaires et les femmes en grande précarité\n🚿 Une douche\n🧴 Des produits d'hygiène\n💬 Une écoute, dans un lieu où l'on se sent en sécurité\n📍 31 rue de Cuire, Lyon\n\nAlors le 12 février, tu chantes, tu danses… et tu aides 🪩\n\nTague une copine qui a le cœur sur la main 👇\n\n🎟️ Regular ticket à 13,99 €, places limitées\n👉 Réserve ta place, lien en bio\n\n#soireecaritative #latoile #lyon #soireelyon #lyonqueer #soireefilles #AllAboutHer"
     },
     {
+      "id": "aah-2027-01-02-essai-1",
+      "date": "2027-01-02T12:00:00+01:00",
+      "type": "reel",
+      "medias": [
+        "aah/media/2027-01-02/a02_essai_1.mp4"
+      ],
+      "couverture": "aah/media/2027-01-02/a02_essai_1_couverture.jpg",
+      "essai": "manuel",
+      "identifier": [
+        "annelob69"
+      ],
+      "valide": true,
+      "legende": "La soirée filles la plus folle de Lyon arrive 🪩\nVendredi 12 février à L'Atelier, avec Annelo'B @annelob69 aux platines\n\n🎶 Blind test géant, dancefloor et refrains à pleine voix, toutes ensemble\n1 € par entrée reversé à @latoile.accueil 💛\n\nTague celle que tu emmènes 👇\n\n🎟️ Billetterie : https://shotgun.live/fr/events/all-about-her-vendredi-12-fevrier-a-l-atelier-lyon-9eme (lien aussi en bio)\n\n#soireelyon #lyonqueer #soireefilles #djlyon #AllAboutHer"
+    },
+    {
       "id": "aah-2027-01-02-story-methode-1",
       "date": "2027-01-02T12:30:00+01:00",
       "type": "story",
@@ -580,6 +595,36 @@
       ],
       "valide": true,
       "legende": "Tu connais Désenchantée par cœur… et tu la chantes fort, même faux 🎶\nAlors cette publication est pour toi\n\nAu blind test, ce n'est pas la plus calée qui gagne\nC'est la plus rapide : tu buzzes direct sur ton téléphone 👍\n\nForme ton équipe dès maintenant\n4 pintes offertes à l'équipe gagnante 🍺\nTague tes coéquipières 👇\n\n🎟️ Regular ticket à 13,99 €, places limitées\n👉 Réserve ta place, lien en bio\n\n#blindtest #soireelyon #lyonqueer #soireefilles #AllAboutHer"
+    },
+    {
+      "id": "aah-2027-01-02-essai-2",
+      "date": "2027-01-02T15:00:00+01:00",
+      "type": "reel",
+      "medias": [
+        "aah/media/2027-01-02/a02_essai_2.mp4"
+      ],
+      "couverture": "aah/media/2027-01-02/a02_essai_2_couverture.jpg",
+      "essai": "manuel",
+      "identifier": [
+        "annelob69"
+      ],
+      "valide": true,
+      "legende": "La soirée filles la plus folle de Lyon arrive 🪩\nVendredi 12 février à L'Atelier, avec Annelo'B @annelob69 aux platines\n\n🎶 Blind test géant, dancefloor et refrains à pleine voix, toutes ensemble\n1 € par entrée reversé à @latoile.accueil 💛\n\nTague celle que tu emmènes 👇\n\n🎟️ Billetterie : https://shotgun.live/fr/events/all-about-her-vendredi-12-fevrier-a-l-atelier-lyon-9eme (lien aussi en bio)\n\n#soireelyon #lyonqueer #soireefilles #djlyon #AllAboutHer"
+    },
+    {
+      "id": "aah-2027-01-02-essai-3",
+      "date": "2027-01-02T18:00:00+01:00",
+      "type": "reel",
+      "medias": [
+        "aah/media/2027-01-02/a02_essai_3.mp4"
+      ],
+      "couverture": "aah/media/2027-01-02/a02_essai_3_couverture.jpg",
+      "essai": "manuel",
+      "identifier": [
+        "annelob69"
+      ],
+      "valide": true,
+      "legende": "La soirée filles la plus folle de Lyon arrive 🪩\nVendredi 12 février à L'Atelier, avec Annelo'B @annelob69 aux platines\n\n🎶 Blind test géant, dancefloor et refrains à pleine voix, toutes ensemble\n1 € par entrée reversé à @latoile.accueil 💛\n\nTague celle que tu emmènes 👇\n\n🎟️ Billetterie : https://shotgun.live/fr/events/all-about-her-vendredi-12-fevrier-a-l-atelier-lyon-9eme (lien aussi en bio)\n\n#soireelyon #lyonqueer #soireefilles #djlyon #AllAboutHer"
     },
     {
       "id": "aah-2027-01-02-story-19h",
