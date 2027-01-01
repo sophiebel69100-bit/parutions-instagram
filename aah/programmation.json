@@ -645,6 +645,21 @@
       "valide": true
     },
     {
+      "id": "aah-2027-01-03-essai-teaser",
+      "date": "2027-01-03T12:00:00+01:00",
+      "type": "reel",
+      "medias": [
+        "aah/media/2027-01-03/a03_essai_teaser.mp4"
+      ],
+      "couverture": "aah/media/2027-01-03/a03_essai_teaser_couverture.jpg",
+      "essai": "manuel",
+      "identifier": [
+        "annelob69"
+      ],
+      "valide": true,
+      "legende": "Lyon, les filles… ça va bouger ! 🪩\nVendredi 12 février, première édition de la All About HER à L'Atelier (Lyon 9)\n\n🎧 Annelo'B @annelob69 aux platines\n🎶 Blind test géant, dancefloor et refrains à pleine voix, toutes ensemble\n1 € par entrée reversé à @latoile.accueil 💛\n\nTague la copine qui vient avec toi 👇\n\n🎟️ Billetterie : https://shotgun.live/fr/events/all-about-her-vendredi-12-fevrier-a-l-atelier-lyon-9eme (lien aussi en bio)\n\n#soireelyon #lyonqueer #soireefilles #djlyon #AllAboutHer"
+    },
+    {
       "id": "aah-2027-01-03-story-plus-1230",
       "date": "2027-01-03T12:30:00+01:00",
       "type": "story",
