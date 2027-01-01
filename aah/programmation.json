@@ -602,6 +602,15 @@
       "valide": true
     },
     {
+      "id": "aah-2027-01-02-story-reponse-blindtest",
+      "date": "2027-01-02T10:00:00+01:00",
+      "type": "story",
+      "medias": [
+        "aah/media/2027-01-02/a02_reponse_blindtest.jpg"
+      ],
+      "valide": false
+    },
+    {
       "id": "aah-2027-01-02-post",
       "date": "2027-01-02T11:00:00+01:00",
       "type": "post",
