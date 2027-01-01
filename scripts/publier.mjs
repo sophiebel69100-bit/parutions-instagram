@@ -96,6 +96,7 @@ for (const p of prog.parutions || []) {
     await attendrePret(c.id);
     const pub = await api('POST', IG + '/media_publish', { creation_id: c.id });
     etat.published[p.id] = new Date().toISOString();
+    (etat.ids ||= {})[p.id] = pub.id;
     console.log('PUBLIÉ', p.id, pub.id);
   } catch (e) {
     console.log('ERREUR', p.id, `essai ${etat.essais[p.id]}/${MAX_ESSAIS}`, String(e.message || e));
@@ -104,3 +105,17 @@ for (const p of prog.parutions || []) {
 }
 sauver();
 console.log('Terminé', new Date().toLocaleString('fr-FR', { timeZone: 'Europe/Paris' }));
+
+// Statistiques des reels d'essai (vues, temps de visionnage, partages…) pendant 7 jours
+for (const p of prog.parutions || []) {
+  const id = (etat.ids || {})[p.id];
+  if (!p.essai || !id || Date.now() - Date.parse(etat.published[p.id]) > 7 * 24 * 3600e3) continue;
+  if (Date.now() - Date.parse(((etat.stats || {})[p.id] || {}).maj || 0) < 3 * 3600e3) continue; // toutes les 3 h
+  try {
+    const r = await api('GET', '/' + id + '/insights', { metric: 'views,reach,likes,comments,shares,saved,ig_reels_avg_watch_time' });
+    const st = { maj: new Date().toISOString() };
+    for (const m of r.data || []) st[m.name] = (m.values && m.values[0] ? m.values[0].value : m.total_value?.value);
+    (etat.stats ||= {})[p.id] = st;
+  } catch (e) { console.log('Statistiques indisponibles', p.id, String(e.message || e).slice(0, 200)); }
+}
+sauver();
