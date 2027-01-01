@@ -52,7 +52,8 @@
   "aah-2026-12-30-story-plus-2000": "2026-12-31T20:08:57.069Z",
   "aah-2027-01-01-story-minuit": "2026-12-31T23:00:00.049Z",
   "aah-2027-01-01-post": "2027-01-01T10:01:38.293Z",
-  "aah-2027-01-01-story-plus-1400": "2027-01-01T13:03:35.780Z"
+  "aah-2027-01-01-story-plus-1400": "2027-01-01T13:03:35.780Z",
+  "aah-2027-01-02-essai-1": "2027-01-01T13:52:27.833Z"
  },
  "essais": {
   "aah-2026-12-15-reel-platines": 1,
@@ -106,8 +107,24 @@
   "aah-2026-12-30-story-plus-2000": 1,
   "aah-2027-01-01-story-minuit": 1,
   "aah-2027-01-01-post": 1,
-  "aah-2027-01-01-story-plus-1400": 1
+  "aah-2027-01-01-story-plus-1400": 1,
+  "aah-2027-01-02-essai-1": 1
  },
  "refreshedAt": "2026-12-29T14:06:47.812Z",
- "tokenValideJusquA": "2027-02-27T14:06:47.813Z"
+ "tokenValideJusquA": "2027-02-27T14:06:47.813Z",
+ "ids": {
+  "aah-2027-01-02-essai-1": "18039580679914066"
+ },
+ "stats": {
+  "aah-2027-01-02-essai-1": {
+   "maj": "2027-01-01T13:52:28.272Z",
+   "views": 0,
+   "reach": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "ig_reels_avg_watch_time": 0
+  }
+ }
 }
