@@ -81,7 +81,11 @@ for (const p of prog.parutions || []) {
       const q = { media_type: 'REELS', video_url: url(p.medias[0]), caption: legende, share_to_feed: p.grille === false ? 'false' : 'true' };
       if (p.couverture) q.cover_url = url(p.couverture);
       if (p.essai) q.trial_params = JSON.stringify({ graduation_strategy: p.essai === 'manuel' ? 'MANUAL' : 'SS_PERFORMANCE' });
-      c = await api('POST', IG + '/media', q);
+      if (Array.isArray(p.identifier) && p.identifier.length) {
+        q.user_tags = JSON.stringify(p.identifier.map(u => ({ username: u })));
+        try { c = await api('POST', IG + '/media', q); }
+        catch (e) { console.log('IDENTIFICATION REFUSÉE, publication sans', p.id, String(e.message || e)); delete q.user_tags; c = await api('POST', IG + '/media', q); }
+      } else c = await api('POST', IG + '/media', q);
     } else if (p.type === 'story') {
       const f = p.medias[0];
       c = await api('POST', IG + '/media', estVideo(f) ? { media_type: 'STORIES', video_url: url(f) } : { media_type: 'STORIES', image_url: url(f) });
