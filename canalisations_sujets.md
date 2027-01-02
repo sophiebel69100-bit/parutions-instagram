@@ -1,3 +1,18 @@
+# IDENTITÉ 2027 (02/01/2027, demandée par Sophie) — PRIME SUR TOUTES LES RÈGLES PLUS BAS
+
+- Nom : Sophie Bonnenfant, signature « Sophie B. » ; ne plus jamais écrire « Bel » ni « Neuro Hypno Praticienne » dans une nouvelle parution
+- Signature des visuels : « SOPHIE B. · HYPNOSE · MAGNÉTISEUSE · COUPEUSE DE FEU »
+- Compte : @sophie.b.hypnose.coupedefeu (https://www.instagram.com/sophie.b.hypnose.coupedefeu/)
+- Site : https://sophieblyon.fr (remplace sophiebelneuropraticienne.fr) ; e-mail : sophieblyon@gmail.com
+- Positionnement : « Magnétiseuse et coupeuse de feu · L'hypnose pour revenir à Toi » ; visio partout en France, à domicile à Lyon et dans l'Est lyonnais
+- Outils, dans cet ordre : magnétisme, coupe de feu, hypnose éricksonienne, Breathwork Hypnotique, audio hypnose, balade méditative (ne citer que ceux-là ; plus de PNL, d'EMDR ni de « neuro »)
+- Coupe de feu : don transmis par son papa il y a 20 ans ; sur place elle pose ses mains, la sensation monte puis disparaît en quelques minutes ; à distance une photo suffit, « je pose mes mains, l'univers fait le reste » ; ce que les personnes rapportent, jamais une promesse ; TOUJOURS en complément des soins (15 min sous l'eau fraîche, le 15 ou le 112 si c'est grave) ; 50 € sur place, 30 € à distance ; elle va intervenir auprès de l'hôpital (ne rien annoncer tant qu'elle n'en parle pas)
+- Elle a repris son nom de naissance et sa liberté (« Je prends ma liberté. Et je n'ai plus à me justifier pour ça. ») : thème possible, avec ses mots, sans parler de séparation au-delà de ce qui est dans son livre
+- NOUVELLE CHARTE VISUELLE (remplace le modèle lavande du 30/09) : fond ivoire #f7f3ec, sable #e9dfd0, vert sauge #8f9d82 (fonds clairs #e8ebe2), textes brun #3d342a, doré profond #8f6a2c ; titres en Cormorant Garamond majuscules espacées, mots mis en valeur en Allura doré, texte en Ubuntu ; boutons dorés (dégradé #B98A5E → #C9A227, texte blanc) ; logo « Sophie B. » (main dorée, feuillage sauge) : media/logo/logo-sophie-b.png, en petit sur les visuels de marque ; plus aucune touche lavande ni violette
+- Polices : fonts.css du dépôt sophiebel69100-bit/mon-site-internet-a-mon-image (site/fonts.css, polices intégrées) pour générer les visuels en HTML + capture
+- Appels à l'action (un seul par parution) : « 🔥 Coupe de feu sur place ou à distance · lien en bio » ; « Découvre mes outils · sophieblyon.fr · lien en bio » ; livre « 📖 Mon livre · L'abondance, du chaos au secret révélé · 9 € · lien en bio » (extraits du livre seulement) ; pas d'offre visio 15 min sur Instagram (règle du 21/12)
+- Rythme (02/01) : 1 publication feed par jour (12h30) + 1 story par jour (18h), préparées automatiquement chaque matin par la tâche programmée « Publications Instagram quotidiennes Sophie B. »
+
 # Sujets de canalisations (fournis par Sophie le 17/11/2026)
 Reliés à son livre et à ses prises de conscience. Cocher [x] quand un sujet est publié.
 Sophie autorise (17/11) à trouver aussi des sujets soi-même, reliés de près ou d'un peu plus loin à ces thèmes : les ajouter dans « Sujets ajoutés ».
@@ -198,7 +213,7 @@ Le site GitHub Pages doit rester sous 1 Go : à chaque préparation, retirer (gi
 
 ## STORIES — NOUVELLE FORMULE (21/12, validée par Sophie)
 - 1 story par jour (18h), plus de cartes texte pastel
-- Vraie photo ou vraie vidéo de la banque en plein écran, lumière chaude, texte court en bas (Ubuntu), signature SOPHIE BEL
+- Vraie photo ou vraie vidéo de la banque en plein écran, lumière chaude, texte court en bas (Ubuntu), signature SOPHIE B. (voir IDENTITÉ 2027)
 - Rendez-vous : lundi ce que je vis · mercredi phrase de mon livre (citation exacte) · vendredi petit jeu (réponse le lendemain) · dimanche ce que j'ai appris
 - Jamais inventer : uniquement le livre ou ce que Sophie a dit
 - Offre visio 15 min ANNULÉE : ne plus jamais l'utiliser (CTA = livre)
