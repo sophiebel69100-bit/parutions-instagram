@@ -3,7 +3,7 @@ import fs from 'node:fs';
 
 const TOKEN = process.env.IG_TOKEN;
 const PROG = process.env.PROG || 'programmation.json';
-const ATTENDU = process.env.COMPTE || 'sophiebel.neuropraticienne';
+const ATTENDUS = (process.env.COMPTE || 'sophie.b.hypnose.coupedefeu,sophiebel.neuropraticienne').split(',');
 const BASE = 'https://sophiebel69100-bit.github.io/parutions-instagram/';
 const GRAPH = 'https://graph.instagram.com/v22.0';
 const FENETRE_HEURES = 12;
@@ -47,7 +47,7 @@ if (Date.now() - Date.parse(etat.refreshedAt || 0) > 7 * 24 * 3600e3) {
 
 const me = await api('GET', '/me', { fields: 'user_id,username,followers_count' });
 console.log('Compte', me.username, me.followers_count ?? '?', 'abonnés');
-if (me.username !== ATTENDU) { console.log(`Mauvais compte : ${me.username} au lieu de ${ATTENDU}, rien n'est publié`); process.exit(0); }
+if (!ATTENDUS.includes(me.username)) { console.log(`Mauvais compte : ${me.username} au lieu de ${ATTENDUS.join(' ou ')}, rien n'est publié`); process.exit(0); }
 const IG = '/' + (me.user_id || me.id);
 const prog = await fetch(BASE + PROG + '?t=' + Date.now()).then(r => r.json());
 const url = f => BASE + f;
