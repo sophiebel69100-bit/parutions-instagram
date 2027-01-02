@@ -724,7 +724,7 @@
       "medias": [
         "aah/media/2027-01-03/a03_places_feed.jpg"
       ],
-      "valide": false,
+      "valide": true,
       "legende": "Plus qu'une quarantaine de places à prix réduit ! 🎟️\n\nLe vendredi 12 février, on se retrouve à L'Atelier (Lyon 9) pour une soirée 100 % femmes : blind test géant, refrains à pleine voix et dancefloor jusqu'à 2h avec @annelob69\n\nTu hésites parce que tu viendrais seule ? Aucun problème, viens comme tu es 💛 Tu ne resteras pas seule longtemps, promis.\n\nAprès ces places, ce sera plein tarif et rien ne se vendra sur place, ni entrées ni planches. Tout est sur Shotgun, lien en bio 🎟️\n\n1 € par entrée reversé à @latoile.accueil 💛\n\nTague la copine avec qui tu veux chanter 👇\n\n#soireelyon #soireefilles #lyonqueer #blindtest #AllAboutHer"
     },
     {
@@ -734,7 +734,7 @@
       "medias": [
         "aah/media/2027-01-03/a03_places_story_1.jpg"
       ],
-      "valide": false
+      "valide": true
     },
     {
       "id": "aah-2027-01-03-story-places-2",
@@ -743,7 +743,7 @@
       "medias": [
         "aah/media/2027-01-03/a03_places_story_2.jpg"
       ],
-      "valide": false
+      "valide": true
     },
     {
       "id": "aah-2027-01-03-story-places-3",
@@ -752,7 +752,7 @@
       "medias": [
         "aah/media/2027-01-03/a03_places_story_3.jpg"
       ],
-      "valide": false
+      "valide": true
     },
     {
       "id": "aah-2027-01-03-essai-teaser",
