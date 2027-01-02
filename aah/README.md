@@ -34,3 +34,6 @@ Même méthode que canalisations_sujets.md : hook = situation vécue, phrase de 
 - (30/12) Pas d'émoji micro 🎤 dans les légendes (on ne chante pas au micro) : utiliser 🎶
 - (30/12) Compte Instagram de La Toile : @latoile.accueil (à taguer à chaque mention)
 - (31/12) Jeu blind test émojis publié le 31/12 : réponses Umbrella (Rihanna), ...Baby One More Time (Britney Spears), Single Ladies (Beyoncé), Mamma Mia (ABBA). 1 place à gagner, tirage parmi les bonnes réponses, annonce en story le 01/01 (tirage le 1er janvier)
+
+## Lien billetterie suivi (depuis le 02/01/2027)
+Dans les légendes AAH, utiliser : https://shotgun.live/events/all-about-her-vendredi-12-fevrier-a-l-atelier-lyon-9eme?utm_source=bio-instagram
