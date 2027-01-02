@@ -115,6 +115,10 @@ for (const p of prog.parutions || []) {
     const r = await api('GET', '/' + id + '/insights', { metric: 'views,reach,likes,comments,shares,saved,ig_reels_avg_watch_time' });
     const st = { maj: new Date().toISOString() };
     for (const m of r.data || []) st[m.name] = (m.values && m.values[0] ? m.values[0].value : m.total_value?.value);
+    try {
+      const r2 = await api('GET', '/' + id + '/insights', { metric: 'profile_visits,follows' });
+      for (const m of r2.data || []) st[m.name] = (m.values && m.values[0] ? m.values[0].value : m.total_value?.value);
+    } catch (e) { st.profil = 'indisponible'; }
     (etat.stats ||= {})[p.id] = st;
   } catch (e) { console.log('Statistiques indisponibles', p.id, String(e.message || e).slice(0, 200)); }
 }
